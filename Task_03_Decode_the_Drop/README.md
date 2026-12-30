@@ -1,139 +1,130 @@
-Task 03 – Decode the Drop
+# 🔐 Task 03 – Decode the Drop
 
-Ascent Labs | Security Analyst Internship
+### Cybersecurity Investigation | Ascent Labs Security Analyst Internship
 
-Overview
+\<p align="center">   \<img src="[https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge](https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Task-03-blue?style=for-the-badge](https://img.shields.io/badge/Task-03-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge](https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge](https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge)" /> \</p>
 
-Task 03, Decode the Drop, focuses on investigating suspicious encoded content and verifying the integrity of digital documents.
+## 📌 Project Overview
 
-This assignment involves two cybersecurity investigation activities:
+**Decode the Drop** is a hands-on cybersecurity investigation designed to explore encoded malicious content and verify the integrity of digital documents.
 
-Encoded String Analysis: Identifying and decoding five suspicious strings extracted from a simulated malicious executable and a phishing email to understand the attacker's intended actions.
+This assignment focuses on two important areas of security analysis:
 
-Document Integrity Verification: Using SHA-256 hashing to compare three versions of a Semester V Computer Networks syllabus and identify potential document tampering.
+1. **Encoded String Investigation:** Analysing and decoding five suspicious strings to uncover concealed information and understand potential attacker intentions.
+2. **Document Integrity Verification:** Applying SHA-256 cryptographic hashing to examine three copies of a Semester V Computer Networks syllabus and identify possible document tampering.
 
-The objective is to develop practical skills in data decoding, threat analysis, cryptographic hashing and digital evidence verification.
+The investigation demonstrates how encoding analysis, cryptographic hashing and evidence-based reasoning can help security analysts identify suspicious activity and verify digital information.
 
-Objectives
+---
 
-Identify different encoding techniques used to conceal suspicious information.
+## 🎯 Investigation Objectives
 
-Decode five encoded strings using CyberChef.
+- Identify encoding techniques used to conceal information.
+- Decode suspicious strings using CyberChef.
+- Recognise multiple layers of encoding.
+- Interpret decoded content and understand potential malicious intent.
+- Calculate SHA-256 hashes of supplied PDF documents.
+- Compare document hashes against an official reference hash.
+- Identify potential document modifications.
+- Maintain structured investigation evidence and technical documentation.
 
-Understand and document the potential intentions behind the decoded content.
+---
 
-Identify layered encoding techniques.
+## 🛠️ Tools & Technologies
 
-Calculate SHA-256 hashes for supplied PDF documents.
+| Tool / Technology | Purpose                                      |
+| :---------------- | :------------------------------------------- |
+| **CyberChef**     | Decoding strings and calculating file hashes |
+| **Base64**        | Decoding encoded data                        |
+| **URL Encoding**  | Analysing encoded URLs                       |
+| **Hexadecimal**   | Interpreting hexadecimal-encoded data        |
+| **ROT13**         | Analysing character substitution             |
+| **SHA-256**       | Verifying document integrity                 |
+| **PDF Reader**    | Inspecting and comparing PDF documents       |
 
-Compare calculated hashes against the officially published hash.
+**Primary Investigation Tool:** [CyberChef – The Cyber Swiss Army Knife](https://gchq.github.io/CyberChef/)
 
-Identify modified or tampered documents.
+---
 
-Understand the differences between encoding, encryption and hashing.
+## 🔍 Part 01 – Encoded String Investigation
 
-Maintain clear investigation records and supporting evidence.
+### Objective
 
-Tools Used
+Investigate five suspicious encoded strings supplied in the assignment evidence pack and uncover the information concealed within them.
 
-Tool
+### Investigation Methodology
 
-Purpose
+1. Examine each encoded string.
+2. Identify the possible encoding format.
+3. Select the appropriate CyberChef operation.
+4. Decode the string and inspect the output.
+5. Check whether additional decoding layers are present.
+6. Interpret the decoded information.
+7. Document the findings and capture screenshots.
 
-CyberChef
+### Key Areas of Analysis
 
-Decoding encoded strings and calculating SHA-256 hashes
+- Base64 decoding
+- URL decoding
+- Hexadecimal decoding
+- ROT13 substitution
+- Automatic encoding identification
+- Multi-layer decoding
 
-SHA-256
+### Expected Deliverables
 
-Verifying document integrity
+- Five decoded strings.
+- Identification of encoding techniques.
+- Interpretation of decoded outputs.
+- Analysis of potential attacker intentions.
+- Screenshots documenting the decoding process.
 
-PDF Reader
+---
 
-Inspecting and comparing syllabus documents
+## 🧮 Part 02 – Syllabus Integrity Investigation
 
-Primary tool: CyberChef
+### Objective
 
-Task Breakdown
+Determine whether the three distributed copies of the Semester V Computer Networks syllabus are authentic or have been modified.
 
-Part 1 – Encoded String Investigation
+### Documents Under Investigation
 
-Five suspicious strings are provided in the assignment evidence pack.
+| Document | Source          |
+| :------- | :-------------- |
+| Copy A   | College Website |
+| Copy B   | WhatsApp Group  |
+| Copy C   | Email           |
 
-The investigation involves examining and identifying the encoding techniques, applying the appropriate CyberChef operations, and analysing the resulting decoded text.
+### Investigation Methodology
 
-Encoding techniques covered include:
-
-Base64
-
-URL Encoding
-
-Hexadecimal
-
-ROT13
-
-Automatic format detection using Magic
-
-Some strings may contain multiple layers of encoding, requiring more than one decoding operation.
-
-Deliverables:
-
-Five decoded strings.
-
-Identified encoding methods.
-
-Explanation of the decoded content.
-
-Analysis of the potential actions described by the strings.
-
-Screenshots of CyberChef operations and outputs.
-
-Part 2 – Syllabus Integrity Investigation
-
-Three copies of the Semester V Computer Networks syllabus are supplied from different distribution channels:
-
-Copy A – College Website
-
-Copy B – WhatsApp Group
-
-Copy C – Email
-
-The official SHA-256 hash provided in the assignment is used as the reference for verifying document integrity.
-
-Investigation procedure:
-
-Load each syllabus PDF into CyberChef.
-
-Apply the SHA2 operation with the size configured to 256 bits.
-
-Record the generated SHA-256 hash.
-
-Compare each hash with the official reference hash.
-
-Identify any mismatching document.
-
-Inspect the document to identify differences and understand the possible reason for modification.
-
-Deliverables:
-
-SHA-256 hash of all three PDF files.
-
-Hash comparison results.
-
-Identification of the genuine and potentially modified copies.
-
-Documentation of observed document differences.
-
-Official Reference Hash
-
-The assignment provides the following SHA-256 hash for the genuine syllabus:
-
+1. Import each PDF into CyberChef.
+2. Apply the SHA2 operation with the output size configured to 256 bits.
+3. Calculate and record the SHA-256 hash of each document.
+4. Compare the generated hashes against the official reference hash.
+5. Identify documents with matching and mismatching hashes.
+6. Inspect the documents to investigate any differences.
+7. Record the results and supporting evidence.
+
+### Official Reference SHA-256
+
+```text
 e1810ee23962302444887edc581cc4dc7c26841d705b426346cbddb95b34b3d5
+```
 
-This value is used as the reference during the integrity verification process.
+### Key Concepts
 
-Repository Structure
+- Cryptographic hashing
+- SHA-256 algorithm
+- File integrity verification
+- Digital document authenticity
+- Hash comparison
+- Document tampering detection
 
+---
+
+## 📁 Project Structure
+
+```text
 Task_03_Decode_the_Drop/
 │
 ├── README.md
@@ -161,45 +152,49 @@ Task_03_Decode_the_Drop/
 ├── Task_03_Investigation_Report.pdf
 │
 └── Task_03_Final_Questions.pdf
+```
 
-Note: Evidence filenames and report names are proposed organisation conventions. The original assignment files should be preserved.
+---
 
-Key Learning Outcomes
+## 📚 Key Learning Outcomes
 
-Through this assignment, the investigation aims to strengthen practical understanding of:
+This investigation provides practical exposure to:
 
-Common data encoding techniques.
+- Understanding common data encoding techniques.
+- Analysing suspicious and concealed information.
+- Recognising potentially malicious commands and URLs.
+- Using CyberChef for cybersecurity investigations.
+- Understanding cryptographic hash functions.
+- Applying SHA-256 for digital file integrity verification.
+- Identifying potential document tampering.
+- Collecting, organising and presenting digital evidence.
+- Developing analytical and investigative thinking.
 
-Multi-layer encoding and decoding.
+---
 
-Suspicious content analysis.
+## 🛡️ Security Considerations
 
-Cryptographic hash functions.
+- All encoded strings are analysed strictly for educational and investigative purposes.
+- Suspicious URLs and decoded commands should not be executed.
+- Potentially malicious URLs should remain defanged in reports.
+- Original PDF files should be preserved during hash verification.
+- Hash values must be recorded accurately.
+- Investigation conclusions should be supported by collected evidence.
 
-SHA-256-based file integrity verification.
+---
 
-Digital document authenticity.
+## 📝 Conclusion
 
-Evidence collection and technical documentation.
+The **Decode the Drop** assignment combines encoded content analysis with digital document integrity verification to demonstrate two important aspects of cybersecurity investigation.
 
-Security Considerations
+Through the use of CyberChef and SHA-256 hashing, this task explores how concealed information can be uncovered, suspicious content can be examined, and document authenticity can be assessed using cryptographic techniques.
 
-All supplied strings are part of a fictional cybersecurity training exercise.
+It reinforces the importance of systematic investigation, technical analysis and evidence-based conclusions in cybersecurity.
 
-Decoding operations are performed for analysis only.
+---
 
-Suspicious URLs and commands must not be executed or visited.
-
-Encoded content should remain defanged in investigation records.
-
-Original PDF files should be preserved without modification.
-
-Hash values should be recorded accurately.
-
-Conclusions should be based on verifiable evidence.
-
-Conclusion
-
-Task 03 provides practical exposure to two important areas of cybersecurity: analysing concealed information and verifying digital file integrity.
-
-By combining encoding analysis with cryptographic hashing, this investigation demonstrates how security analysts can examine suspicious content, identify potential threats and establish whether digital documents have been altered.
+\<p align="center">
+&#x20; \<b>AScent LABS | SECURITY ANALYST INTERNSHIP\</b>
+&#x20; \<br/>
+&#x20; \<i>Learn • Investigate • Analyse • Secure\</i>
+\</p>
