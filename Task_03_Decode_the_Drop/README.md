@@ -193,4 +193,4 @@ It reinforces the importance of systematic investigation, technical analysis and
 
 ---
 
-\<p align="center">   \<b>AScent LABS | SECURITY ANALYST INTERNSHIP\</b>   \<br/>   \<i>Learn • Investigate • Analyse • Secure\</i> \</p>
+<p align="center">   <b>AScent LABS | SECURITY ANALYST INTERNSHIP</b>   <br/>   <i>Learn • Investigate • Analyse • Secure</i> </p>
