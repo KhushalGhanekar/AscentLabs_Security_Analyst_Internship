@@ -1,0 +1,17 @@
+# Ascent Labs Security Analyst Internship - Task 3 - training material, all fictional.
+# Each string is on ONE line. Copy a whole line (without the label) into CyberChef's Input.
+
+String 1:
+cG93ZXJzaGVsbCAtTm9Qcm9maWxlIC1XaW5kb3dTdHlsZSBIaWRkZW4gLUNvbW1hbmQgIldyaXRlLUhvc3QgJ1RSQUlOSU5HIFNBTVBMRTogc3RhZ2UgMSB3b3VsZCBkb3dubG9hZCBoeHhwOi8vc2l0bm0tdXBkYXRlWy5deHl6L3BhdGNoLmRhdCci
+
+String 2:
+https%3A%2F%2Fsitnm-feeportal%5B.%5Dcom%2Fpay%3Froll%3DSIT24EC019%26amount%3D5000%26ref%3DFINAL-REMINDER
+
+String 3:
+545241494e494e472053414d504c453a20636f707920446f63756d656e74735c666573745f726567697374726174696f6e732e786c737820746f20687878703a2f2f3230332e302e3131335b2e5d3138382f64726f70
+
+String 4:
+Abgr gb frys: gur srfg gernfhere unf abg ghearq ba gjb-fgrc ybtva. Gel ure nppbhag orsber Fngheqnl.
+
+String 5:
+NTQ1MjQxNDk0ZTQ5NGU0NzIwNTM0MTRkNTA0YzQ1M2EyMDcwNjU3MjczNjk3Mzc0NjU2ZTYzNjUyMDJkMjA2MzZmNzA3OTIwNzQ2ODY5NzMyMDY2Njk2YzY1MjA3NDZmMjA3NDY4NjUyMDUzNzQ2MTcyNzQ3NTcwMjA2NjZmNmM2NDY1NzIyMDYxNzMyMDU3Njk2ZTY0NmY3NzczNTU3MDY0NjE3NDY1MmU2NTc4NjU=
