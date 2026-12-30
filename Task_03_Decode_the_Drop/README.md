@@ -2,7 +2,7 @@
 
 ### Cybersecurity Investigation | Ascent Labs Security Analyst Internship
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge](https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Task-03-blue?style=for-the-badge](https://img.shields.io/badge/Task-03-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge](https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge](https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge)" /> \</p>
+\<img src="[https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge](https://img.shields.io/badge/Internship-Security%20Analyst-183153?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Task-03-blue?style=for-the-badge](https://img.shields.io/badge/Task-03-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge](https://img.shields.io/badge/Focus-Threat%20Analysis-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge](https://img.shields.io/badge/Tool-CyberChef-orange?style=for-the-badge)" /> 
 
 ## 📌 Project Overview
 
